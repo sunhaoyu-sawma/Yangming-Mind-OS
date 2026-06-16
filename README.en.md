@@ -1,6 +1,8 @@
 # Yangming Mind OS
 
-A practical Obsidian / Markdown system that turns Wang Yangming's philosophy into action, clearer decisions, daily reflection, and less inner conflict.
+Ancient Chinese philosophy redesigned as a practical action system.
+
+An AI-ready Obsidian / Markdown vault for turning Wang Yangming's philosophy into action, clearer decisions, daily reflection, and less inner conflict.
 
 > Knowing is not enough. Action is the proof.
 
@@ -8,7 +10,7 @@ A practical Obsidian / Markdown system that turns Wang Yangming's philosophy int
 
 Yangming Mind OS is not a collection of historical notes or mystical quotes.
 
-It is a ready-to-use Markdown vault for people who know what they should do but struggle to act. It helps you turn ideas into small actions, check whether anxiety or vanity is distorting your decisions, and build a daily reflection practice that is concrete rather than abstract.
+It is a ready-to-use Markdown vault for people who know what they should do but struggle to act. It helps you turn knowing into action, reduce overthinking and decision noise, and build a daily reflection practice that is concrete rather than abstract.
 
 Fastest way to start:
 
