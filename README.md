@@ -6,6 +6,8 @@
 
 > 知道不是结束，做到才是开始。
 
+![Yangming Mind OS Preview](assets/preview.png)
+
 ## 30 秒看懂
 
 Yangming Mind OS 不是王阳明资料合集，也不是玄学鸡汤。
