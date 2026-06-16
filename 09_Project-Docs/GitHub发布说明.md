@@ -4,6 +4,8 @@
 
 An AI-ready Obsidian / Markdown system for turning Wang Yangming's philosophy into action, decision-making, and daily self-cultivation.
 
+AI-ready Obsidian vault based on the Yangming Action Loop: Know, Align, Act, Reflect.
+
 ## 推荐 Topics
 
 - obsidian
@@ -17,17 +19,29 @@ An AI-ready Obsidian / Markdown system for turning Wang Yangming's philosophy in
 - second-brain
 - decision-making
 - daily-reflection
+- personal-growth
+- eastern-philosophy
+- knowledge-management
+- procrastination
+- decision-clarity
 
 ## 发布前检查项
 
 - README.md 首屏是否清楚
 - README.en.md 是否自然
+- preview 图是否显示
 - LICENSE 是否显示正常
 - 文件夹结构是否完整
 - 英文示例是否存在
 - AI 工作流是否清楚
+- Prompt Pack 是否能直接复制
+- Examples 是否足够清楚
+- Home.md 或 Start Here 是否足够清楚
 - GitHub 页面是否能看到主要文件夹
-- 是否准备好截图或预览图
+- Topics 是否设置
+- About description 是否设置
+- 是否考虑设为 Template repository
+- 是否能在 3 分钟内完成第一次使用
 
 ## Public 前隐私确认
 

@@ -6,16 +6,22 @@ An AI-ready Obsidian / Markdown vault for turning Wang Yangming's philosophy int
 
 > Knowing is not enough. Action is the proof.
 
+![Yangming Mind OS Preview](assets/preview.png)
+
 ## 30-Second Overview
 
 Yangming Mind OS is not a collection of historical notes or mystical quotes.
 
 It is a ready-to-use Markdown vault for people who know what they should do but struggle to act. It helps you turn knowing into action, reduce overthinking and decision noise, and build a daily reflection practice that is concrete rather than abstract.
 
+The core method is the Yangming Action Loop:
+
+Know -> Align -> Act -> Reflect
+
 Fastest way to start:
 
 1. Open this folder as an Obsidian vault.
-2. Start with `00_Start-Here`.
+2. Start with `Home.md`.
 3. Use `04_Daily-Practice/每日省察模板.md` for daily reflection.
 4. Use `03_Decision-System/决策校准模板.md` for important decisions.
 5. Copy prompts from `05_AI-Prompts` or `07_English-Version` into ChatGPT, Claude, or a local AI assistant.
@@ -25,6 +31,12 @@ Fastest way to start:
 Yangming Mind OS is not just a collection of notes about Wang Yangming.
 
 It is a practical knowledge system designed to help people turn knowing into doing, reduce overthinking, make clearer decisions, and practice self-cultivation through real-life situations.
+
+The difference is simple: this project does not only explain philosophy. It turns philosophy into tools.
+
+The loop is:
+
+philosophical concept -> action template -> AI prompt -> daily feedback
 
 ## Core Ideas
 
@@ -79,6 +91,15 @@ This project is for people who:
 ## Using AI Prompts
 
 Open `05_AI-Prompts` or `07_English-Version/05_AI-Prompt-Yangming-Perspective.md`, copy the prompt into ChatGPT, Claude, or a local AI assistant, and paste your real situation into the marked section.
+
+## How It Is Used
+
+Yangming Mind OS is not an app, a SaaS product, or a chatbot itself.
+
+- GitHub is the project page for discovery, download, and stars.
+- Obsidian is the main interface for daily use.
+- Markdown files are the system content, templates, and examples.
+- AI prompts are the question-answering workflow for ChatGPT, Claude, or local AI.
 
 ## Project Status
 

@@ -14,9 +14,13 @@ Yangming Mind OS 不是王阳明资料合集，也不是玄学鸡汤。
 
 它是一个可以直接用 Obsidian 打开的 Markdown 知识库，帮助你把“我知道”转成“我今天做了什么”，把焦虑、虚荣、攀比、恐惧从决策里拆出来，并用每日省察建立稳定的行动系统。
 
+核心方法是 Yangming Action Loop：
+
+Know｜知道 -> Align｜校准 -> Act｜行动 -> Reflect｜省察
+
 如果你只想最快开始：
 
-1. 打开 `00_Start-Here/如何使用这个系统.md`
+1. 用 Obsidian 打开这个文件夹，然后打开 `Home.md`
 2. 每天填一次 `04_Daily-Practice/每日省察模板.md`
 3. 遇到重要选择时填 `03_Decision-System/决策校准模板.md`
 4. 想让 AI 帮你分析时，复制 `05_AI-Prompts/王阳明视角分析模板.md`
@@ -32,6 +36,12 @@ Yangming Mind OS 不是王阳明资料合集，也不是玄学鸡汤。
 ## 这个项目是什么？
 
 它是一套基于 Obsidian / Markdown 的开源知识库模板，适合直接作为 Obsidian vault 打开使用。目标是帮助现代人把“知道”变成“做到”，把“想明白”变成“能行动”，把东方哲学转化为可以每天使用的行动系统。
+
+它和普通资料库的区别是：别人是在整理思想，这个项目是在把思想做成工具。它的路径是：
+
+哲学概念 -> 行动模板 -> AI Prompt -> 每日反馈
+
+大多数效率系统从任务开始，Yangming Mind OS 从“知道和做到之间的断层”开始。
 
 ## 为什么做这个项目？
 
@@ -112,6 +122,17 @@ Yangming Mind OS 不是王阳明资料合集，也不是玄学鸡汤。
 | `07_English-Version` | 面向英文用户的核心模板 |
 | `08_Resources` | 资料索引和延伸阅读 |
 | `09_Project-Docs` | 路线图、发布检查和项目文档 |
+
+## 它最终如何使用？
+
+它不是 App，不是 SaaS，也不是聊天机器人本体。
+
+- GitHub 页面：给别人看项目介绍、下载、Star
+- Obsidian 页面：真正使用这个系统
+- Markdown 文件：系统的内容、模板和案例
+- AI Prompt：让 ChatGPT / Claude / 本地 AI 帮你问答分析
+
+你可以自己填写模板，也可以把 Prompt 复制给 AI，让 AI 帮你把问题拆成今天能做的一小步。
 
 ## 适合谁使用？
 
