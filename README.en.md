@@ -1,14 +1,28 @@
 # Yangming Mind OS
 
-A practical Obsidian / Markdown system for turning Wang Yangming's philosophy into action, clearer decisions, daily reflection, and less inner conflict.
+A practical Obsidian / Markdown system that turns Wang Yangming's philosophy into action, clearer decisions, daily reflection, and less inner conflict.
+
+> Knowing is not enough. Action is the proof.
+
+## 30-Second Overview
+
+Yangming Mind OS is not a collection of historical notes or mystical quotes.
+
+It is a ready-to-use Markdown vault for people who know what they should do but struggle to act. It helps you turn ideas into small actions, check whether anxiety or vanity is distorting your decisions, and build a daily reflection practice that is concrete rather than abstract.
+
+Fastest way to start:
+
+1. Open this folder as an Obsidian vault.
+2. Start with `00_Start-Here`.
+3. Use `04_Daily-Practice/每日省察模板.md` for daily reflection.
+4. Use `03_Decision-System/决策校准模板.md` for important decisions.
+5. Copy prompts from `05_AI-Prompts` or `07_English-Version` into ChatGPT, Claude, or a local AI assistant.
 
 ## What is this project?
 
 Yangming Mind OS is not just a collection of notes about Wang Yangming.
 
 It is a practical knowledge system designed to help people turn knowing into doing, reduce overthinking, make clearer decisions, and practice self-cultivation through real-life situations.
-
-Core slogan: knowing is not the end; doing is the beginning.
 
 ## Core Ideas
 
@@ -51,13 +65,21 @@ This project is for people who:
 5. Use the decision-making template when facing important choices.
 6. Use AI prompt templates for guided reflection.
 
+## What You Can Do With It
+
+- Turn a vague goal into a 10-minute next action
+- Identify why you keep postponing something you already understand
+- Check whether a decision is driven by anxiety, vanity, comparison, or fear
+- Reflect on one real situation every day instead of collecting more theory
+- Ask AI for practical analysis using a Yangming-inspired framework
+
 ## Using AI Prompts
 
 Open `05_AI-Prompts` or `07_English-Version/05_AI-Prompt-Yangming-Perspective.md`, copy the prompt into ChatGPT, Claude, or a local AI assistant, and paste your real situation into the marked section.
 
 ## Project Status
 
-v0.2 pre-release preparation stage. The project is being prepared for a public GitHub release.
+v0.2 pre-release preparation stage. The project is usable as a local Obsidian vault and is being prepared for a public GitHub release.
 
 ## Roadmap
 
