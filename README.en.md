@@ -72,6 +72,7 @@ This project is for people who:
 - Check whether a decision is driven by anxiety, vanity, comparison, or fear
 - Reflect on one real situation every day instead of collecting more theory
 - Ask AI for practical analysis using a Yangming-inspired framework
+- Learn from concrete examples such as procrastination, project decisions, and anxiety around external judgment
 
 ## Using AI Prompts
 
