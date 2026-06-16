@@ -1,6 +1,8 @@
 # Yangming Mind OS｜阳明心学行动系统
 
-> 一个基于 Obsidian / Markdown 的现代心学行动系统：把王阳明心学转化为可执行的行动、决策、反内耗和每日练习模板。
+> A practical Obsidian / Markdown system for turning knowing into action through Wang Yangming's philosophy.
+
+> 把王阳明心学转化为可执行的行动、决策、反内耗和每日练习模板。
 
 > 知道不是结束，做到才是开始。
 
@@ -16,6 +18,14 @@ Yangming Mind OS 不是王阳明资料合集，也不是玄学鸡汤。
 2. 每天填一次 `04_Daily-Practice/每日省察模板.md`
 3. 遇到重要选择时填 `03_Decision-System/决策校准模板.md`
 4. 想让 AI 帮你分析时，复制 `05_AI-Prompts/王阳明视角分析模板.md`
+
+## 你会得到什么？
+
+- 一套可以直接用 Obsidian 打开的个人行动系统
+- 一套把“知道但做不到”拆成小行动的模板
+- 一套帮助你识别焦虑、虚荣、攀比、恐惧的决策工具
+- 一套可以直接复制给 ChatGPT / Claude / 本地 AI 使用的王阳明视角 Prompt
+- 一套每日省察和每周回顾模板
 
 ## 这个项目是什么？
 
