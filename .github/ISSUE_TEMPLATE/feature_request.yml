@@ -1,0 +1,23 @@
+name: Feature Request
+description: Propose a practical improvement to the system.
+title: "[Feature] "
+labels: ["content"]
+body:
+  - type: textarea
+    id: situation
+    attributes:
+      label: What real situation is underserved?
+      description: Describe the user and the problem, not only the requested file.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What should a user be able to do afterward?
+    validations:
+      required: true
+  - type: textarea
+    id: smallest
+    attributes:
+      label: Smallest useful version
+      description: Suggest one focused, reviewable deliverable.

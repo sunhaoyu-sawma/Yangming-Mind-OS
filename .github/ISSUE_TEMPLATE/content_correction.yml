@@ -1,0 +1,29 @@
+name: Content Correction
+description: Report an inaccurate claim, quotation, source, translation, or unsafe wording.
+title: "[Content correction] "
+labels: ["content", "source verification"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: File and section
+      placeholder: "01_Core-Concepts/知行合一.md — 原典依据"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is inaccurate or unclear?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source or evidence
+      description: Include edition, chapter, page or a stable link when possible.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction
