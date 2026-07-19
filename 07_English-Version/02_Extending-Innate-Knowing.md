@@ -1,3 +1,10 @@
+---
+title: Extending Innate Knowing
+type: concept
+lang: en
+updated: 2026-07-19
+status: maintained
+---
 # Extending Innate Knowing
 
 ## Modern Meaning

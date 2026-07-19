@@ -1,3 +1,10 @@
+---
+title: Before / After Examples
+type: case
+lang: zh-CN
+updated: 2026-07-19
+status: maintained
+---
 # Before / After Examples
 
 这些示例展示 Yangming Mind OS 如何把模糊问题变成可执行行动。

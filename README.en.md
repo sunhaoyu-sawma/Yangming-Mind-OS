@@ -1,112 +1,133 @@
 # Yangming Mind OS
 
-Ancient Chinese philosophy redesigned as a practical action system.
+[English](./README.en.md) · [简体中文](./README.md) · [3-minute start](./00_Start-Here/3分钟快速开始.md) · [Documentation](https://sunhaoyu-sawma.github.io/Yangming-Mind-OS/)
 
-An AI-ready Obsidian / Markdown vault for turning Wang Yangming's philosophy into action, clearer decisions, daily reflection, and less inner conflict.
+![Yangming Mind OS: an open system for clearer thinking, decisions, emotional awareness, and self-cultivation](./assets/banner.svg)
 
-> Knowing is not enough. Action is the proof.
+> An open, bilingual knowledge system that turns selected ideas from Wang Yangming into practical tools for thinking, decision-making, emotional awareness, and self-cultivation.
 
-![Yangming Mind OS Preview](assets/preview.png)
+It is not a quote archive, a mystical doctrine, or a productivity app. Start with a real situation, use one worksheet, take one observable step, and review what happened.
 
-## 30-Second Overview
+## Understand it in 30 seconds
 
-Yangming Mind OS is not a collection of historical notes or mystical quotes.
+| Your situation | What the project offers | Start here |
+| --- | --- | --- |
+| You know what matters but keep postponing it | A 10-minute action method and evidence-based action card | [Action Plan Template](./07_English-Version/10_Action-Plan-Template.md) |
+| Strong emotions are affecting a decision | A fact/interpretation split and a decision check | [Decision Check Template](./07_English-Version/08_Decision-Check-Template.md) |
+| You want a reflection practice without self-blame | Daily and weekly review worksheets | [Daily Reflection Template](./07_English-Version/04_Daily-Reflection-Template.md) |
+| You want to understand the philosophical basis | Source-aware explanations written for newcomers | [English Edition](./07_English-Version/README.md) |
 
-It is a ready-to-use Markdown vault for people who know what they should do but struggle to act. It helps you turn knowing into action, reduce overthinking and decision noise, and build a daily reflection practice that is concrete rather than abstract.
+Wang Yangming (1472–1529) was a Ming-dynasty thinker associated with the School of Mind. You do not need classical Chinese or prior knowledge of Chinese philosophy to use this project.
 
-The core method is the Yangming Action Loop:
+## What makes this different
 
-Know -> Align -> Act -> Reflect
+Many repositories preserve quotations or reading notes. Yangming Mind OS is designed around a practical loop:
 
-Fastest way to start:
+![The Yangming Action Loop: Know, Align, Act, Reflect](./assets/workflow.svg)
 
-1. Open this folder as an Obsidian vault.
-2. Start with `Home.md`.
-3. Use `04_Daily-Practice/每日省察模板.md` for daily reflection.
-4. Use `03_Decision-System/决策校准模板.md` for important decisions.
-5. Copy prompts from `05_AI-Prompts` or `07_English-Version` into ChatGPT, Claude, or a local AI assistant.
+- **Know:** What do the facts already show? What remains an assumption?
+- **Align:** What might anxiety, status, comparison, fear, or avoidance be distorting?
+- **Act:** Which small, reversible action can produce new evidence?
+- **Reflect:** What happened, and should you continue, adjust, or stop?
 
-## What is this project?
+This loop is a project-authored modern framework, not a quotation from Wang Yangming.
 
-Yangming Mind OS is not just a collection of notes about Wang Yangming.
+## Start in three minutes
 
-It is a practical knowledge system designed to help people turn knowing into doing, reduce overthinking, make clearer decisions, and practice self-cultivation through real-life situations.
+1. Write one situation that is happening now.
+2. Separate observable facts from your first interpretation.
+3. Name the emotion or motive that may be narrowing your view.
+4. Choose an action you can begin within ten minutes.
+5. Define visible evidence and a time to review the result.
 
-The difference is simple: this project does not only explain philosophy. It turns philosophy into tools.
+You can use the files directly on GitHub, in any Markdown editor, or as an Obsidian vault:
 
-The loop is:
+```bash
+git clone https://github.com/sunhaoyu-sawma/Yangming-Mind-OS.git
+```
 
-philosophical concept -> action template -> AI prompt -> daily feedback
+## Practical tools
 
-## Core Ideas
+- [Daily Reflection Template](./07_English-Version/04_Daily-Reflection-Template.md)
+- [Decision Check Template](./07_English-Version/08_Decision-Check-Template.md)
+- [Weekly Review Template](./07_English-Version/09_Weekly-Review-Template.md)
+- [Action Plan Template](./07_English-Version/10_Action-Plan-Template.md)
+- [AI Prompt: Yangming Perspective](./07_English-Version/05_AI-Prompt-Yangming-Perspective.md)
+- [Example: Procrastination](./07_English-Version/06_Example-Procrastination.md)
+- [Example: Continue or Quit a Project](./07_English-Version/07_Example-Continue-or-Quit-a-Project.md)
 
-- Unity of Knowledge and Action: knowing is not enough; action is the real proof
-- Extending Innate Knowing: decision-making starts with inner clarity
-- Practicing through Real Situations: real life is the training ground
-- Reducing Selfish Desires: identify anxiety, vanity, comparison, and fear
-- Daily Reflection: improve a little every day
+The Chinese edition also includes a 30-day practice, annual review, workplace-conflict worksheet, relationship-reflection worksheet, and five filled case studies. Translation contributions are welcome.
 
-## Folder Structure
+## Content architecture
 
-- `00_Start-Here`: quick start and usage guide
-- `01_Core-Concepts`: modern explanations of key Yangming ideas
-- `02_Action-System`: action breakdown and anti-procrastination templates
-- `03_Decision-System`: decision clarity and motivation-checking templates
-- `04_Daily-Practice`: daily and weekly reflection templates
-- `05_AI-Prompts`: copy-ready prompts for ChatGPT, Claude, or local AI
-- `06_Examples`: practical usage examples
-- `07_English-Version`: English templates for international users
-- `08_Resources`: reading notes and reference index
-- `09_Project-Docs`: roadmap and release preparation documents
+![Yangming Mind OS content architecture](./assets/architecture.svg)
 
-## Who is this for?
+| Area | Purpose |
+| --- | --- |
+| [`00_Start-Here`](./00_Start-Here/README.md) | Problem-first onboarding |
+| [`01_Core-Concepts`](./01_Core-Concepts/README.md) | Source, modern interpretation, and conceptual links |
+| [`02_Action-System`](./02_Action-System/README.md) | Action and mental models |
+| [`03_Decision-System`](./03_Decision-System/README.md) | Decision-making and emotional awareness |
+| [`04_Daily-Practice`](./04_Daily-Practice/README.md) | Daily, weekly, 30-day, and annual practice |
+| [`05_AI-Prompts`](./05_AI-Prompts/README.md) | Privacy-aware AI-assisted reflection |
+| [`06_Examples`](./06_Examples/README.md) | Filled cases and reusable scenario worksheets |
+| [`07_English-Version`](./07_English-Version/README.md) | English explanations, templates, and cases |
+| [`08_Resources`](./08_Resources/README.md) | Citation status, editions, and reading notes |
+| [`09_Project-Docs`](./09_Project-Docs/README.md) | Maintenance decisions and content standards |
 
-This project is for people who:
+## Historical text, interpretation, and application
 
-- Know many things but struggle to act
-- Feel stuck in overthinking
-- Want to build a personal action system
-- Use Obsidian or Markdown
-- Want to combine Eastern philosophy with modern productivity
-- Want to use AI for self-reflection and decision-making
+Every substantial concept should keep three layers visible:
 
-## How to use
+1. **Historical text:** a short quotation or a precise source location.
+2. **Modern interpretation:** an explanation written for present-day readers.
+3. **Project application:** worksheets, questions, and practice suggestions created by this project.
 
-1. Clone or download this repository.
-2. Open it as an Obsidian vault.
-3. Start with `00_Start-Here`.
-4. Use the daily reflection template.
-5. Use the decision-making template when facing important choices.
-6. Use AI prompt templates for guided reflection.
+Translations in this repository are explanatory, not canonical. If a quotation cannot be located, it must be marked “source to be verified” rather than presented as authentic. See the [citation guide](./08_Resources/引用与来源规范.md).
 
-## What You Can Do With It
+## Example output
 
-- Turn a vague goal into a 10-minute next action
-- Identify why you keep postponing something you already understand
-- Check whether a decision is driven by anxiety, vanity, comparison, or fear
-- Reflect on one real situation every day instead of collecting more theory
-- Ask AI for practical analysis using a Yangming-inspired framework
-- Learn from concrete examples such as procrastination, project decisions, and anxiety around external judgment
+![A filled daily reflection example](./assets/content-preview.svg)
 
-## Using AI Prompts
+A useful session should end with an action, evidence, and a review time—not merely an inspiring sentence.
 
-Open `05_AI-Prompts` or `07_English-Version/05_AI-Prompt-Yangming-Perspective.md`, copy the prompt into ChatGPT, Claude, or a local AI assistant, and paste your real situation into the marked section.
+## Documentation site
 
-## How It Is Used
+The project uses VitePress because it can reuse the Markdown source, provide local search and bilingual navigation, and deploy to GitHub Pages with a small maintenance footprint.
 
-Yangming Mind OS is not an app, a SaaS product, or a chatbot itself.
+- Expected URL: <https://sunhaoyu-sawma.github.io/Yangming-Mind-OS/>
+- Local preview: `npm install && npm run docs:dev`
 
-- GitHub is the project page for discovery, download, and stars.
-- Obsidian is the main interface for daily use.
-- Markdown files are the system content, templates, and examples.
-- AI prompts are the question-answering workflow for ChatGPT, Claude, or local AI.
-
-## Project Status
-
-v0.2 pre-release preparation stage. The project is usable as a local Obsidian vault and is being prepared for a public GitHub release.
+The current remote repository is not accessible, so the public URL will become live only after the repository is restored, this work is merged, and Pages is configured to use GitHub Actions.
 
 ## Roadmap
 
-- v0.1: local draft with basic structure and Chinese templates
-- v0.2: pre-release content quality, English templates, license, and contribution guide
-- v0.3: public GitHub release, examples, screenshots, and community feedback
+- **v1.0:** stable structure, bilingual positioning, sources, core templates, cases, documentation site, and open-source governance.
+- **v1.1:** a more coherent template system.
+- **v1.2:** a community case library with strong anonymization guidance.
+- **v1.3:** broader English coverage and international contribution workflows.
+- **v2.0:** an optional interactive layer that keeps Markdown portable.
+
+See [ROADMAP.md](./ROADMAP.md) and [CHANGELOG.md](./CHANGELOG.md).
+
+## Contributing
+
+Useful contributions include source verification, natural English, usable templates, anonymized cases, Obsidian workflows, link fixes, and clearer explanations.
+
+Read [CONTRIBUTING.md](./CONTRIBUTING.md), choose a [Good First Issue](./GOOD_FIRST_ISSUES.md), and keep each pull request focused on one concern.
+
+The project does not buy stars, use bots, or trade stars. Sustainable growth comes from usefulness, clarity, consistent releases, and honest sharing.
+
+## Disclaimer
+
+This is an educational reflection project. It is not an official Wang Yangming, Obsidian, academic, religious, medical, mental-health, legal, financial, or human-resources service. Do not use a worksheet as a substitute for qualified help in high-risk situations.
+
+## Star History
+
+If the system helps you make one clearer decision or take one responsible step, consider starring the repository so others can find it.
+
+[![Star History Chart](https://api.star-history.com/svg?repos=sunhaoyu-sawma/Yangming-Mind-OS&type=Date)](https://star-history.com/#sunhaoyu-sawma/Yangming-Mind-OS&Date)
+
+## License
+
+Original project documentation, templates, and code are available under the [MIT License](./LICENSE). Short quotations, third-party names, and linked resources remain subject to their own rights. The MIT license does not relicense copyrighted modern translations or images.

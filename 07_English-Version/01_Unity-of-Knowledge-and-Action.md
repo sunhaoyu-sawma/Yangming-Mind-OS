@@ -1,3 +1,10 @@
+---
+title: Unity of Knowledge and Action
+type: concept
+lang: en
+updated: 2026-07-19
+status: maintained
+---
 # Unity of Knowledge and Action
 
 ## Modern Meaning

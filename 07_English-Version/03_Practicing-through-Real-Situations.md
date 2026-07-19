@@ -1,3 +1,10 @@
+---
+title: Practicing through Real Situations
+type: concept
+lang: en
+updated: 2026-07-19
+status: maintained
+---
 # Practicing through Real Situations
 
 ## Modern Meaning

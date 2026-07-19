@@ -1,3 +1,10 @@
+---
+title: Start Here
+type: guide
+lang: en
+updated: 2026-07-19
+status: maintained
+---
 # Start Here
 
 Yangming Mind OS is an AI-ready Obsidian / Markdown vault for turning knowing into action.

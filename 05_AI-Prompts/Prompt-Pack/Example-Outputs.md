@@ -1,3 +1,10 @@
+---
+title: Example Outputs
+type: reference
+lang: zh-CN
+updated: 2026-07-19
+status: maintained
+---
 # Example Outputs
 
 这些示例说明：复制 Prompt 后，AI 的输出应该具体到今天能行动。
