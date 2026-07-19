@@ -1,0 +1,31 @@
+{
+  "name": "yangming-mind-os",
+  "version": "1.0.0-rc.1",
+  "private": true,
+  "type": "module",
+  "description": "A bilingual open knowledge system for turning Wang Yangming's ideas into practical tools.",
+  "scripts": {
+    "docs:dev": "vitepress .",
+    "docs:build": "vitepress build .",
+    "docs:preview": "vitepress preview .",
+    "lint:markdown": "markdownlint-cli2 '**/*.md' '#node_modules' '#.vitepress/cache' '#.vitepress/dist' '#work' '#99_Archive'",
+    "check:spelling": "cspell lint --no-progress --show-suggestions '**/*.md' '!99_Archive/**' '!node_modules/**' '!work/**'",
+    "check:links": "node scripts/check-links.mjs",
+    "check:filenames": "node scripts/check-filenames.mjs",
+    "check:docs": "node scripts/check-docs.mjs",
+    "generate:index": "node scripts/generate-index.mjs",
+    "check:index": "npm run generate:index && git diff --exit-code -- CONTENT_INDEX.md",
+    "quality": "npm run lint:markdown && npm run check:spelling && npm run check:links && npm run check:filenames && npm run check:docs && npm run check:index && npm run docs:build"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "cspell": "10.0.1",
+    "markdownlint-cli2": "0.23.1",
+    "vitepress": "1.6.4"
+  },
+  "overrides": {
+    "vite": "6.4.3"
+  }
+}

@@ -6,3 +6,7 @@
 *.tmp
 node_modules/
 .env
+.vitepress/cache/
+.vitepress/dist/
+work/
+*.log

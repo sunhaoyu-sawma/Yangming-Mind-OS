@@ -1,0 +1,43 @@
+{
+  "version": "0.2",
+  "language": "en,en-GB",
+  "useGitignore": true,
+  "enableGlobDot": true,
+  "ignorePaths": [
+    "99_Archive/**",
+    "node_modules/**",
+    ".vitepress/cache/**",
+    ".vitepress/dist/**",
+    "work/**",
+    "package-lock.json"
+  ],
+  "words": [
+    "Yangming",
+    "Haoyu",
+    "Obsidian",
+    "VitePress",
+    "frontmatter",
+    "mindset",
+    "roadmap",
+    "self-cultivation",
+    "Wang",
+    "Ming-dynasty",
+    "CITATION",
+    "V2EX",
+    "Reddit",
+    "Product Hunt",
+    "Hacker News",
+    "WCAG",
+    "Changelog",
+    "workflow",
+    "workflows",
+    "anonymization",
+    "relicense",
+    "relicensed",
+    "PKM",
+    "oklch",
+    "Noto",
+    "Consolas",
+    "Typora"
+  ]
+}
