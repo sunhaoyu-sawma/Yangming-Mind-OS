@@ -20,7 +20,7 @@ jobs:
 
       - name: Check Markdown links
         id: lychee
-        uses: lycheeverse/lychee-action@v2.8.0
+        uses: lycheeverse/lychee-action@v2.9.0
         with:
           args: >-
             --no-progress
@@ -32,7 +32,7 @@ jobs:
 
       - name: Open or update failure issue
         if: failure()
-        uses: peter-evans/create-issue-from-file@v5
+        uses: peter-evans/create-issue-from-file@v6
         with:
           title: "docs: scheduled external-link check failed"
           content-filepath: ./lychee/out.md
