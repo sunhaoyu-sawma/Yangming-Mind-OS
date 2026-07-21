@@ -24,7 +24,6 @@ jobs:
         with:
           args: >-
             --no-progress
-            --exclude-mail
             --exclude-path node_modules
             --exclude-path 99_Archive
             './**/*.md'
