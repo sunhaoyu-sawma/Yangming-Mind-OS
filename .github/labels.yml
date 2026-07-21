@@ -22,3 +22,6 @@
 - name: source verification
   color: "e99695"
   description: Historical source, quotation, or edition needs verification
+- name: maintenance
+  color: "fbca04"
+  description: Routine upkeep, automation, dependencies, or repository housekeeping
