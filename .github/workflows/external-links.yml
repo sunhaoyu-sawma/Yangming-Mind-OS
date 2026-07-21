@@ -24,8 +24,13 @@ jobs:
         with:
           args: >-
             --no-progress
+            --root-dir '${{ github.workspace }}'
+            --fallback-extensions md
+            --scheme http
+            --scheme https
             --exclude-path node_modules
             --exclude-path 99_Archive
+            --exclude-path work
             './**/*.md'
           fail: true
 

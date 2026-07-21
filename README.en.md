@@ -126,7 +126,7 @@ This is an educational reflection project. It is not an official Wang Yangming, 
 
 If the system helps you make one clearer decision or take one responsible step, consider starring the repository so others can find it.
 
-[![Star History Chart](https://api.star-history.com/svg?repos=sunhaoyu-sawma/Yangming-Mind-OS&type=Date)](https://star-history.com/#sunhaoyu-sawma/Yangming-Mind-OS&Date)
+[View the Star History chart](https://star-history.com/#sunhaoyu-sawma/Yangming-Mind-OS&Date)
 
 ## License
 

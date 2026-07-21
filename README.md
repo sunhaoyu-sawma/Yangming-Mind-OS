@@ -164,7 +164,7 @@ AI 只用于帮助提问、拆解和寻找盲点，不替你做决定。不要�
 
 如果这个系统确实帮助你完成了一次更清楚的判断或行动，欢迎 Star，让更多需要它的人发现项目。
 
-[![Star History Chart](https://api.star-history.com/svg?repos=sunhaoyu-sawma/Yangming-Mind-OS&type=Date)](https://star-history.com/#sunhaoyu-sawma/Yangming-Mind-OS&Date)
+[查看 Star History 图表](https://star-history.com/#sunhaoyu-sawma/Yangming-Mind-OS&Date)
 
 ## License
 
