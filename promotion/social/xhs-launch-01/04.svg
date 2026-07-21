@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440">
+  <rect width="1080" height="1440" fill="#F3F0E8"/>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; fill: #1C1D28; }
+    .label { font-size: 22px; font-weight: 650; letter-spacing: 3px; }
+    .title { font-size: 76px; font-weight: 760; letter-spacing: -2px; }
+    .body { font-size: 34px; font-weight: 450; }
+    .small { font-size: 24px; font-weight: 500; }
+    .number { font-size: 22px; font-weight: 650; letter-spacing: 2px; }
+  </style>
+  <text class="label" x="84" y="92">YANGMING MIND OS</text>
+  <rect x="928" y="66" width="34" height="34" fill="#C94F3D"/>
+  
+  <text class="body" x="84" y="238" fill="#666572">用 3 分钟，处理一个真实问题</text>
+  <text x="84" y="360" font-size="60" font-weight="760">不要先读完整个项目</text>
+  <g transform="translate(84 480)">
+    <circle cx="42" cy="42" r="42" fill="#C94F3D"/>
+    <text x="42" y="54" text-anchor="middle" font-size="34" font-weight="720" fill="#F3F0E8">1</text>
+    <text x="112" y="32" font-size="34" font-weight="700">事实是什么？</text>
+    <text x="112" y="78" font-size="25" fill="#666572">只写可以确认的，不把推测混进来</text>
+  </g>
+  <g transform="translate(84 650)">
+    <circle cx="42" cy="42" r="42" fill="#1C1D28"/>
+    <text x="42" y="54" text-anchor="middle" font-size="34" font-weight="720" fill="#F3F0E8">2</text>
+    <text x="112" y="32" font-size="34" font-weight="700">什么正在带偏判断？</text>
+    <text x="112" y="78" font-size="25" fill="#666572">焦虑、证明欲、攀比、恐惧，还是逃避</text>
+  </g>
+  <g transform="translate(84 820)">
+    <circle cx="42" cy="42" r="42" fill="#1C1D28"/>
+    <text x="42" y="54" text-anchor="middle" font-size="34" font-weight="720" fill="#F3F0E8">3</text>
+    <text x="112" y="32" font-size="34" font-weight="700">下一步能小到什么程度？</text>
+    <text x="112" y="78" font-size="25" fill="#666572">10 分钟内能开始，完成后能留下证据</text>
+  </g>
+  <g transform="translate(84 990)">
+    <circle cx="42" cy="42" r="42" fill="#1C1D28"/>
+    <text x="42" y="54" text-anchor="middle" font-size="34" font-weight="720" fill="#F3F0E8">4</text>
+    <text x="112" y="32" font-size="34" font-weight="700">什么时候回看？</text>
+    <text x="112" y="78" font-size="25" fill="#666572">用结果修正判断，不把复盘写成自责</text>
+  </g>
+  <line x1="84" y1="1340" x2="996" y2="1340" stroke="#DED9CF" stroke-width="2"/>
+  <text class="small" x="84" y="1390" fill="#666572">开源 · Markdown-first · 中英双语</text>
+  <text class="number" x="996" y="1390" text-anchor="end">04 / 06</text>
+</svg>

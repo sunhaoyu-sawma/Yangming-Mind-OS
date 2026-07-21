@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440">
+  <rect width="1080" height="1440" fill="#151622"/>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; fill: #F3F0E8; }
+    .label { font-size: 22px; font-weight: 650; letter-spacing: 3px; }
+    .title { font-size: 76px; font-weight: 760; letter-spacing: -2px; }
+    .body { font-size: 34px; font-weight: 450; }
+    .small { font-size: 24px; font-weight: 500; }
+    .number { font-size: 22px; font-weight: 650; letter-spacing: 2px; }
+  </style>
+  <text class="label" x="84" y="92">YANGMING MIND OS</text>
+  <rect x="928" y="66" width="34" height="34" fill="#C94F3D"/>
+  
+  <line x1="84" y1="190" x2="470" y2="190" stroke="#C94F3D" stroke-width="8"/>
+  <text class="title" x="84" y="340">我把「知行合一」</text>
+  <text class="title" x="84" y="452">做成了一个</text>
+  <text class="title" x="84" y="564">开源工具</text>
+  <text class="body" x="88" y="760" fill="#A8A7B0">不是金句库，也不是玄学。</text>
+  <text class="body" x="88" y="818" fill="#A8A7B0">从一个真实问题开始，</text>
+  <text class="body" x="88" y="876" fill="#A8A7B0">最后留下行动与证据。</text>
+  <rect x="716" y="884" width="196" height="196" fill="none" stroke="#393B4F" stroke-width="2"/>
+  <rect x="784" y="952" width="60" height="60" fill="#C94F3D"/>
+  <line x1="646" y1="982" x2="784" y2="982" stroke="#DED9CF" stroke-width="3"/>
+  <line x1="844" y1="982" x2="982" y2="982" stroke="#DED9CF" stroke-width="3"/>
+  <line x1="814" y1="814" x2="814" y2="952" stroke="#DED9CF" stroke-width="3"/>
+  <line x1="814" y1="1012" x2="814" y2="1150" stroke="#DED9CF" stroke-width="3"/>
+  <line x1="84" y1="1340" x2="996" y2="1340" stroke="#393B4F" stroke-width="2"/>
+  <text class="small" x="84" y="1390" fill="#A8A7B0">开源 · Markdown-first · 中英双语</text>
+  <text class="number" x="996" y="1390" text-anchor="end">01 / 06</text>
+</svg>
