@@ -7,8 +7,8 @@ authors:
     given-names: "Haoyu"
 repository-code: "https://github.com/sunhaoyu-sawma/Yangming-Mind-OS"
 url: "https://sunhaoyu-sawma.github.io/Yangming-Mind-OS/"
-version: "1.0.0-rc.1"
-date-released: 2026-07-19
+version: "1.0.0"
+date-released: 2026-07-22
 license: MIT
 abstract: "An open bilingual knowledge system that turns selected ideas from Wang Yangming into practical tools for thinking, decision-making, emotional awareness, and self-cultivation."
 keywords:

@@ -1,6 +1,6 @@
-# Yangming Mind OS v1.0.0-rc.1
+# Yangming Mind OS v1.0.0
 
-This release candidate turns the repository from an early Obsidian vault into a source-aware, bilingual, maintainable open knowledge system.
+This first stable release turns the repository from an early Obsidian vault into a source-aware, bilingual, maintainable open knowledge system.
 
 ## Highlights
 
@@ -26,9 +26,10 @@ This release candidate turns the repository from an early Obsidian vault into a 
 
 ## Known limitations
 
-- The configured GitHub repository is currently unavailable, so the candidate cannot be pushed, deployed, or published as a live Release until the remote URL or access is restored.
 - English coverage does not yet include every Chinese case and long-form practice.
+- Primary-source verification and external editorial review remain ongoing work.
+- Community adoption and repeated practice outcomes have not yet been validated at scale.
 
 ## Next
 
-Collect review feedback, verify more source locations, close English parity gaps, and promote `v1.0.0` only after the release candidate is merged and Pages is live.
+Collect feedback from public users, verify more source locations, close English parity gaps, and turn the first contributor-ready issues into community-owned improvements.

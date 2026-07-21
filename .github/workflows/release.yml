@@ -57,8 +57,8 @@ jobs:
             release_args+=(--prerelease)
           fi
 
-          if [[ "$RELEASE_TAG" == "v1.0.0-rc.1" ]]; then
-            release_args+=(--notes-file RELEASE_NOTES_v1.0.0-rc.1.md)
+          if [[ "$RELEASE_TAG" == "v1.0.0" ]]; then
+            release_args+=(--notes-file RELEASE_NOTES_v1.0.0.md)
           else
             release_args+=(--generate-notes)
           fi

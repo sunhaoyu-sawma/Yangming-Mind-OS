@@ -6,11 +6,11 @@ All notable changes are documented here. The format follows Keep a Changelog pri
 
 ### Planned
 
-- Review feedback from the v1.0 release candidate
 - Verify additional primary-source locations
 - Expand English cases and practice plans
+- Incorporate feedback from the first public users and contributors
 
-## [1.0.0-rc.1] — 2026-07-19
+## [1.0.0] — 2026-07-22
 
 ### Added
 
@@ -36,8 +36,9 @@ All notable changes are documented here. The format follows Keep a Changelog pri
 
 ### Known limitations
 
-- The configured GitHub remote is unavailable, so Pages, Actions, PR, and Release links cannot become live until the repository is restored or the origin is corrected
 - English coverage is complete for onboarding and core tools but not yet at parity with every Chinese case and practice plan
+- Primary-source verification and external editorial review remain ongoing work
+- Community adoption and practice outcomes have not yet been validated at scale
 
-[Unreleased]: https://github.com/sunhaoyu-sawma/Yangming-Mind-OS/compare/v1.0.0-rc.1...HEAD
-[1.0.0-rc.1]: https://github.com/sunhaoyu-sawma/Yangming-Mind-OS/releases/tag/v1.0.0-rc.1
+[Unreleased]: https://github.com/sunhaoyu-sawma/Yangming-Mind-OS/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/sunhaoyu-sawma/Yangming-Mind-OS/releases/tag/v1.0.0
