@@ -1,0 +1,34 @@
+name: Translation Contribution
+description: Propose or review a Chinese/English translation.
+title: "[Translation] "
+labels: ["translation"]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Source file
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: Target language and file
+      placeholder: "English — 07_English-Version/..."
+    validations:
+      required: true
+  - type: textarea
+    id: choices
+    attributes:
+      label: Important translation choices
+      description: Explain terms that should not be translated mechanically.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I distinguished direct quotation from explanatory translation.
+          required: true
+        - label: The text is natural for readers unfamiliar with Wang Yangming.
+          required: true

@@ -1,0 +1,206 @@
+:root {
+  --ym-bg: oklch(1 0 0);
+  --ym-surface: oklch(0.965 0.006 269);
+  --ym-ink: oklch(0.19 0.025 269);
+  --ym-muted: oklch(0.46 0.035 269);
+  --ym-primary: oklch(0.37 0.11 269);
+  --ym-primary-light: oklch(0.63 0.09 269);
+  --ym-action: oklch(0.62 0.18 31);
+  --vp-c-bg: var(--ym-bg);
+  --vp-c-bg-soft: var(--ym-surface);
+  --vp-c-bg-alt: oklch(0.975 0.004 269);
+  --vp-c-text-1: var(--ym-ink);
+  --vp-c-text-2: var(--ym-muted);
+  --vp-c-brand-1: var(--ym-primary);
+  --vp-c-brand-2: oklch(0.31 0.105 269);
+  --vp-c-brand-3: oklch(0.27 0.09 269);
+  --vp-c-brand-soft: oklch(0.92 0.025 269);
+  --vp-font-family-base: "Public Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --vp-font-family-mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  --vp-home-hero-name-color: oklch(0.98 0.006 269);
+  --vp-home-hero-image-background-image: none;
+  --vp-home-hero-image-filter: none;
+}
+
+.dark {
+  --ym-bg: oklch(0.12 0.018 269);
+  --ym-surface: oklch(0.18 0.025 269);
+  --ym-ink: oklch(0.93 0.008 269);
+  --ym-muted: oklch(0.74 0.025 269);
+  --ym-primary: oklch(0.76 0.095 269);
+  --vp-c-bg: var(--ym-bg);
+  --vp-c-bg-soft: var(--ym-surface);
+  --vp-c-bg-alt: oklch(0.15 0.02 269);
+  --vp-c-text-1: var(--ym-ink);
+  --vp-c-text-2: var(--ym-muted);
+  --vp-c-brand-1: var(--ym-primary);
+  --vp-c-brand-2: oklch(0.82 0.08 269);
+  --vp-c-brand-3: oklch(0.86 0.065 269);
+  --vp-c-brand-soft: oklch(0.26 0.05 269);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+}
+
+.VPHomeHero {
+  margin-top: 0;
+  padding: clamp(64px, 10vw, 128px) 24px;
+  background-color: oklch(0.14 0.03 269);
+  background-image: url("../../assets/visual-background.jpg");
+  background-position: center;
+  background-size: cover;
+}
+
+.VPHomeHero .container {
+  max-width: 1180px;
+}
+
+.VPHomeHero .main {
+  max-width: 700px;
+}
+
+.VPHomeHero .name,
+.VPHomeHero .text,
+.VPHomeHero .tagline {
+  color: oklch(0.98 0.006 269);
+  background: none;
+  -webkit-background-clip: initial;
+  background-clip: initial;
+  -webkit-text-fill-color: currentColor;
+  text-shadow: none;
+}
+
+.VPHomeHero .name {
+  max-width: 13ch;
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.VPHomeHero .text {
+  max-width: 20ch;
+  font-size: clamp(1.5rem, 3vw, 2.35rem);
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.VPHomeHero .tagline {
+  max-width: 56ch;
+  opacity: 0.78;
+  text-wrap: pretty;
+}
+
+.VPButton.brand {
+  border: 0;
+  border-radius: 8px;
+  background: var(--ym-action);
+  color: white;
+  box-shadow: none;
+}
+
+.VPButton.brand:hover {
+  background: oklch(0.56 0.18 31);
+}
+
+.VPButton.alt {
+  border: 1px solid oklch(0.78 0.03 269);
+  border-radius: 8px;
+  background: transparent;
+  color: white;
+}
+
+.VPButton.alt:hover {
+  border-color: white;
+  background: oklch(0.24 0.035 269);
+}
+
+.vp-doc {
+  max-width: 72ch;
+}
+
+.vp-doc h1,
+.vp-doc h2,
+.vp-doc h3 {
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.vp-doc p,
+.vp-doc li {
+  text-wrap: pretty;
+}
+
+.vp-doc blockquote {
+  border-left-width: 1px;
+  border-color: var(--ym-primary-light);
+  background: var(--vp-c-bg-soft);
+  padding: 14px 18px;
+}
+
+.vp-doc table {
+  display: table;
+  width: 100%;
+}
+
+.ym-path {
+  margin: 56px 0;
+  padding: clamp(28px, 5vw, 48px);
+  border-radius: 14px;
+  background: var(--vp-c-bg-soft);
+}
+
+.ym-path strong {
+  color: var(--vp-c-brand-1);
+}
+
+.ym-action-point {
+  display: inline-block;
+  width: 0.75em;
+  height: 0.75em;
+  margin-right: 0.5em;
+  border-radius: 3px;
+  background: var(--ym-action);
+}
+
+:focus-visible {
+  outline: 3px solid var(--ym-action);
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .VPHomeHero {
+    padding: 64px 22px;
+    background-position: 62% center;
+  }
+
+  .VPHomeHero .name {
+    font-size: clamp(2.6rem, 14vw, 4rem);
+  }
+
+  .vp-doc table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

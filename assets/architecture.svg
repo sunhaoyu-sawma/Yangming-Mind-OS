@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Yangming Mind OS content architecture</title>
+  <desc id="desc">Real situations lead into concepts and mental models, then templates and cases, followed by practice and feedback.</desc>
+  <rect width="1200" height="620" rx="16" fill="#f7f7fb"/>
+  <g font-family="Public Sans, Noto Sans SC, PingFang SC, system-ui, sans-serif">
+    <text x="70" y="78" fill="#17172b" font-size="34" font-weight="700">内容不是堆叠，而是一条使用路径</text>
+    <text x="70" y="114" fill="#565a78" font-size="18">从真实情境进入，用工具产生行动，再把结果带回知识系统。</text>
+    <g transform="translate(70 170)">
+      <rect width="230" height="112" rx="12" fill="#17172b"/>
+      <text x="24" y="42" fill="#fff" font-size="23" font-weight="700">真实问题</text>
+      <text x="24" y="76" fill="#d3d5e5" font-size="16">拖延 · 冲突 · 选择 · 情绪</text>
+    </g>
+    <path d="M316 226h76" stroke="#686d91" stroke-width="3"/>
+    <path d="m382 215 17 11-17 11" fill="none" stroke="#686d91" stroke-width="3"/>
+    <g transform="translate(412 170)">
+      <rect width="310" height="112" rx="12" fill="#fff" stroke="#a9acc2"/>
+      <text x="24" y="42" fill="#17172b" font-size="23" font-weight="700">概念与心智模型</text>
+      <text x="24" y="76" fill="#565a78" font-size="16">原典依据 · 现代解释 · 连接</text>
+    </g>
+    <path d="M738 226h76" stroke="#686d91" stroke-width="3"/>
+    <path d="m804 215 17 11-17 11" fill="none" stroke="#686d91" stroke-width="3"/>
+    <g transform="translate(834 170)">
+      <rect width="296" height="112" rx="12" fill="#676b91"/>
+      <text x="24" y="42" fill="#fff" font-size="23" font-weight="700">模板与案例</text>
+      <text x="24" y="76" fill="#eff0f8" font-size="16">可复制问题 · 填写示范 · 边界</text>
+    </g>
+    <path d="M982 300v72" stroke="#686d91" stroke-width="3"/>
+    <path d="m971 362 11 17 11-17" fill="none" stroke="#686d91" stroke-width="3"/>
+    <g transform="translate(834 396)">
+      <rect width="296" height="112" rx="12" fill="#e04c32"/>
+      <text x="24" y="42" fill="#fff" font-size="23" font-weight="700">实践与行动证据</text>
+      <text x="24" y="76" fill="#fff2ef" font-size="16">10 分钟动作 · 每周 · 30 天</text>
+    </g>
+    <path d="M818 452H418" stroke="#686d91" stroke-width="3"/>
+    <path d="m431 441-17 11 17 11" fill="none" stroke="#686d91" stroke-width="3"/>
+    <g transform="translate(70 396)">
+      <rect width="326" height="112" rx="12" fill="#343752"/>
+      <text x="24" y="42" fill="#fff" font-size="23" font-weight="700">省察与项目反馈</text>
+      <text x="24" y="76" fill="#d8daea" font-size="16">继续 · 调整 · 停止 · 贡献</text>
+    </g>
+    <path d="M130 380c-26-80 2-143 56-143" fill="none" stroke="#e04c32" stroke-width="3" stroke-dasharray="8 9"/>
+    <path d="m174 250 12-16 13 16" fill="none" stroke="#e04c32" stroke-width="3"/>
+  </g>
+</svg>

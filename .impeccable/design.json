@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "name": "Yangming Mind OS",
+  "source": "DESIGN.md",
+  "generatedAt": "2026-07-19T12:00:00+08:00",
+  "colors": {
+    "page": "oklch(1 0 0)",
+    "surface": "oklch(0.965 0.006 269)",
+    "ink": "oklch(0.19 0.025 269)",
+    "muted": "oklch(0.46 0.035 269)",
+    "indigo": "oklch(0.37 0.11 269)",
+    "vermilion": "oklch(0.62 0.18 31)",
+    "hero": "oklch(0.14 0.03 269)",
+    "actionHover": "oklch(0.56 0.18 31)",
+    "borderOnDark": "oklch(0.78 0.03 269)",
+    "hoverOnDark": "oklch(0.24 0.035 269)"
+  },
+  "colorMeta": {
+    "vermilion": {
+      "role": "Observable action and focus only",
+      "avoid": "Large decorative surfaces"
+    },
+    "indigo": {
+      "role": "Structure, brand, and calm emphasis"
+    }
+  },
+  "typography": {
+    "sans": "\"Public Sans\", \"Noto Sans SC\", \"PingFang SC\", \"Microsoft YaHei\", system-ui, sans-serif",
+    "mono": "ui-monospace, \"SFMono-Regular\", Consolas, monospace"
+  },
+  "typographyMeta": {
+    "bodyMeasure": "72ch",
+    "headingTracking": "-0.025em",
+    "principle": "Editorial hierarchy without decorative historical styling"
+  },
+  "radii": {
+    "control": "8px",
+    "panel": "14px"
+  },
+  "shadows": [],
+  "motion": {
+    "scroll": "smooth",
+    "reducedMotion": "Disable smooth scroll and reduce transitions/animations to 0.01ms"
+  },
+  "breakpoints": {
+    "mobile": "640px"
+  },
+  "components": {
+    "primaryAction": ".VPButton.brand",
+    "secondaryAction": ".VPButton.alt",
+    "practicePath": ".ym-path",
+    "actionPoint": ".ym-action-point",
+    "documentation": ".vp-doc"
+  }
+}

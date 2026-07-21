@@ -1,167 +1,171 @@
-# Yangming Mind OS｜阳明心学行动系统
+# Yangming Mind OS｜阳明心学现代实践系统
 
-> A practical Obsidian / Markdown system for turning knowing into action through Wang Yangming's philosophy.
+[简体中文](./README.md) · [English](./README.en.md) · [3 分钟开始](./00_Start-Here/3分钟快速开始.md) · [文档站](https://sunhaoyu-sawma.github.io/Yangming-Mind-OS/)
 
-> 把王阳明心学转化为可执行的行动、决策、反内耗和每日练习模板。
+![Yangming Mind OS：思考、决策、情绪管理与自我修炼的开源知识系统](./assets/banner.svg)
 
-> 知道不是结束，做到才是开始。
+> 一个把王阳明心学转化为现代人可执行的思考、决策、情绪管理和自我修炼工具的中英双语开源知识系统。
 
-![Yangming Mind OS Preview](assets/preview.png)
+它不是名言集，也不是玄学或“成功学”。你可以直接复制模板，用一个真实问题完成：**知道 → 校准 → 行动 → 省察**。
 
 ## 30 秒看懂
 
-Yangming Mind OS 不是王阳明资料合集，也不是玄学鸡汤。
+| 你可能在经历 | 这里提供什么 | 第一步 |
+| --- | --- | --- |
+| 知道该做，却一直拖 | 10 分钟行动法、行动卡、拖延案例 | [完成 3 分钟练习](./00_Start-Here/3分钟快速开始.md) |
+| 情绪很强，判断不清 | 事实/解释分离、情绪事件记录、低风险下一步 | [记录一次情绪事件](./03_Decision-System/情绪事件记录模板.md) |
+| 面临重要选择 | 动机校准、长期方向、可逆实验 | [使用决策校准模板](./03_Decision-System/决策校准模板.md) |
+| 工作或关系发生冲突 | 责任、边界、沟通请求与填写案例 | [查看场景模板](./06_Examples/README.md) |
+| 想建立稳定练习 | 每日、每周、30 天和年度审视 | [开始一周练习](./04_Daily-Practice/一周练习计划.md) |
 
-它是一个可以直接用 Obsidian 打开的 Markdown 知识库，帮助你把“我知道”转成“我今天做了什么”，把焦虑、虚荣、攀比、恐惧从决策里拆出来，并用每日省察建立稳定的行动系统。
+**适合：** 学生、知识工作者、创作者、管理者、Obsidian / Markdown 用户，以及想把东方思想用于真实生活但不希望它被神秘化的人。
 
-核心方法是 Yangming Action Loop：
+## 为什么值得使用
 
-Know｜知道 -> Align｜校准 -> Act｜行动 -> Reflect｜省察
+很多系统从任务清单开始，这个项目从“理解与行为之间的断层”开始：
 
-如果你只想最快开始：
+- 不只问“我应该做什么”，还问“我基于哪些事实知道它”。
+- 不把情绪当敌人，也不让情绪自动等于事实或命令。
+- 不要求一次想通，而是用可逆的小行动获得新证据。
+- 不把王阳明的原话、现代解释和项目建议混在一起。
+- 不要求安装复杂插件；普通 Markdown 阅读器也能使用。
 
-1. 用 Obsidian 打开这个文件夹，然后打开 `Home.md`
-2. 每天填一次 `04_Daily-Practice/每日省察模板.md`
-3. 遇到重要选择时填 `03_Decision-System/决策校准模板.md`
-4. 想让 AI 帮你分析时，复制 `05_AI-Prompts/王阳明视角分析模板.md`
+与普通王阳明资料整理项目最大的区别是：**这里的每个概念都要连接到现实问题、操作问题、模板、案例和持续练习。**
 
-## 你会得到什么？
+## 3 分钟快速开始
 
-- 一套可以直接用 Obsidian 打开的个人行动系统
-- 一套把“知道但做不到”拆成小行动的模板
-- 一套帮助你识别焦虑、虚荣、攀比、恐惧的决策工具
-- 一套可以直接复制给 ChatGPT / Claude / 本地 AI 使用的王阳明视角 Prompt
-- 一套每日省察和每周回顾模板
+无需先理解全部心学，也无需安装 Obsidian。
 
-## 这个项目是什么？
+1. 打开 [3 分钟快速开始](./00_Start-Here/3分钟快速开始.md)。
+2. 写下一个今天正在发生的问题，分开事实和推测。
+3. 识别此刻的情绪或证明欲可能让你忽略什么。
+4. 选一个 10 分钟内能开始、完成后能留下证据的动作。
+5. 写下回看结果的时间。
 
-它是一套基于 Obsidian / Markdown 的开源知识库模板，适合直接作为 Obsidian vault 打开使用。目标是帮助现代人把“知道”变成“做到”，把“想明白”变成“能行动”，把东方哲学转化为可以每天使用的行动系统。
+如果使用 Obsidian：克隆或下载仓库，将整个文件夹作为 vault 打开，再从 [`Home.md`](./Home.md) 进入。
 
-它和普通资料库的区别是：别人是在整理思想，这个项目是在把思想做成工具。它的路径是：
+```bash
+git clone https://github.com/sunhaoyu-sawma/Yangming-Mind-OS.git
+```
 
-哲学概念 -> 行动模板 -> AI Prompt -> 每日反馈
+![阳明行动循环：知道、校准、行动、省察](./assets/workflow.svg)
 
-大多数效率系统从任务开始，Yangming Mind OS 从“知道和做到之间的断层”开始。
+> `Know → Align → Act → Reflect` 是本项目设计的现代方法，不是王阳明原文。
 
-## 为什么做这个项目？
+## 一次真实使用会发生什么
 
-很多人不是不知道道理，而是：
+场景：评审会上的方案被否定，你想立刻发一封强硬邮件。
 
-- 知道要学习，但没有学
-- 知道要行动，但一直拖
-- 知道要改变，但总是内耗
-- 收藏很多资料，但真正用起来很少
-- 想做长期主义，但每天被焦虑、虚荣、攀比、恐惧带着走
+1. **知道**：确认对方实际指出的三个问题，不把“方案有缺口”直接解释成“我能力不行”。
+2. **校准**：记录愤怒和羞耻，识别自己正在把批评扩大为人身否定。
+3. **行动**：用 10 分钟整理缺失证据，预约一次短沟通，确认重新提交的最低标准。
+4. **省察**：会后记录新事实，决定继续、调整或停止。
 
-王阳明心学里最有现代价值的部分，不是背概念，而是：
+完整填写示范见[职场冲突案例](./06_Examples/职场冲突案例.md)。
 
-- 知行合一：知道不是结束，做到才是开始
-- 致良知：做决策前，先校准自己真正知道的答案
-- 事上练：不要空想，在具体事情里训练自己
-- 去私欲：识别焦虑、虚荣、攀比、恐惧对判断的污染
-- 每日省察：每天修正一点点
+## 你可以直接复制的工具
 
-## 核心模块
+### 反思与练习
 
-### 1. 核心概念 Core Concepts
+- [每日省察模板](./04_Daily-Practice/每日省察模板.md)
+- [每周回顾模板](./04_Daily-Practice/每周回顾模板.md)
+- [一周练习计划](./04_Daily-Practice/一周练习计划.md)
+- [30 天入门计划](./04_Daily-Practice/30天入门计划.md)
+- [年度自我审视模板](./04_Daily-Practice/年度自我审视模板.md)
 
-把王阳明心学拆成现代人能理解、能使用的概念：
+### 行动与决策
 
-- 知行合一
-- 致良知
-- 事上练
-- 心即理
-- 去私欲
-- 每日省察
+- [知行合一行动卡](./02_Action-System/知行合一行动卡.md)
+- [拖延处理模板](./02_Action-System/拖延处理模板.md)
+- [决策校准模板](./03_Decision-System/决策校准模板.md)
+- [情绪事件记录模板](./03_Decision-System/情绪事件记录模板.md)
 
-### 2. 行动系统 Action System
+### 工作与关系
 
-帮助你把“知道”变成“做到”：
+- [工作矛盾处理模板](./06_Examples/工作矛盾处理模板.md)
+- [人际关系反思模板](./06_Examples/人际关系反思模板.md)
+- [五类场景案例](./06_Examples/README.md)
 
-- 把目标拆成今天 10 分钟能做的一步
-- 识别拖延背后的真实原因
-- 把想法变成行动证据
+### AI 辅助
 
-### 3. 决策系统 Decision System
+- [AI 工作流指南](./05_AI-Prompts/AI工作流指南.md)
+- [王阳明视角分析模板](./05_AI-Prompts/王阳明视角分析模板.md)
 
-帮助你在重要选择前校准自己：
+AI 只用于帮助提问、拆解和寻找盲点，不替你做决定。不要上传私人日记、公司机密或他人身份信息。
 
-- 我是真的想做，还是被焦虑推动？
-- 我是在行动，还是在逃避？
-- 我是在追求长期价值，还是在证明自己？
-- 如果没人评价我，我会怎么选？
+## 内容地图
 
-### 4. 每日练习 Daily Practice
+| 目录 | 用途 | 推荐入口 |
+| --- | --- | --- |
+| [`00_Start-Here`](./00_Start-Here/README.md) | 按现实问题开始 | 3 分钟快速开始 |
+| [`01_Core-Concepts`](./01_Core-Concepts/README.md) | 原典依据、现代解释、概念连接 | 知行合一 |
+| [`02_Action-System`](./02_Action-System/README.md) | 行动与心智模型 | 知行合一行动卡 |
+| [`03_Decision-System`](./03_Decision-System/README.md) | 决策和情绪管理 | 情绪事件记录 |
+| [`04_Daily-Practice`](./04_Daily-Practice/README.md) | 每日、每周、30 天、年度练习 | 每日省察 |
+| [`05_AI-Prompts`](./05_AI-Prompts/README.md) | 安全、可复制的 AI 辅助流程 | AI 工作流指南 |
+| [`06_Examples`](./06_Examples/README.md) | 困境、职场、情绪、拖延、关系案例 | 困境分析案例 |
+| [`07_English-Version`](./07_English-Version/README.md) | 为海外读者重写的英文内容 | English Edition |
+| [`08_Resources`](./08_Resources/README.md) | 出处、版本与阅读笔记 | 原典出处索引 |
+| [`09_Project-Docs`](./09_Project-Docs/README.md) | 内容标准和维护记录 | 项目审计 |
+| [`99_Archive`](./99_Archive/README.md) | 已被替代但保留的历史内容 | 归档说明 |
 
-用每日省察减少内耗：
+![Yangming Mind OS 内容架构](./assets/architecture.svg)
 
-- 今天我知道但没做到的是什么？
-- 今天我做到的一件小事是什么？
-- 今天我被什么情绪影响了判断？
-- 明天最小的一步是什么？
+## 推荐阅读路线
 
-### 5. AI Prompts
+- **只想立刻解决一个问题：** [3 分钟快速开始](./00_Start-Here/3分钟快速开始.md) → 对应模板 → 一个案例。
+- **想系统理解方法：** [心学到行动系统转换表](./01_Core-Concepts/心学到行动系统转换表.md) → 核心概念 → 阳明行动循环。
+- **想建立练习：** [每日省察](./04_Daily-Practice/每日省察模板.md) → [一周计划](./04_Daily-Practice/一周练习计划.md) → [30 天计划](./04_Daily-Practice/30天入门计划.md)。
+- **英文读者：** [English README](./README.en.md) → [English Edition](./07_English-Version/README.md)。
+- **内容贡献者：** [引用与来源规范](./08_Resources/引用与来源规范.md) → [贡献指南](./CONTRIBUTING.md) → [Good First Issues](./GOOD_FIRST_ISSUES.md)。
 
-提供可以直接复制给 ChatGPT / Claude / 本地 AI 的提示词，让 AI 帮你进行反思、行动拆解和决策校准。
+## 内容预览
 
-### 6. 使用示例 Examples
+![每日省察模板填写示例](./assets/content-preview.svg)
 
-提供真实场景示例，例如学习拖延、项目是否继续、面对焦虑和外界评价时如何决策。
+仓库内的所有模板都可以直接复制。你可以删改问题、增加自己的标签，但建议保留：事实、情绪/动机、下一步、行动证据和复盘时间。
 
-## 文件夹导览
+## 文档站
 
-| 文件夹 | 用途 |
-| --- | --- |
-| `00_Start-Here` | 新手入口和使用说明 |
-| `01_Core-Concepts` | 心学核心概念的现代化解释 |
-| `02_Action-System` | 行动拆解、拖延处理、知行合一实践 |
-| `03_Decision-System` | 决策校准、真实动机识别、情绪污染检查 |
-| `04_Daily-Practice` | 每日省察、每周回顾、长期练习 |
-| `05_AI-Prompts` | 可复制给 AI 的反思和决策提示词 |
-| `06_Examples` | 真实使用场景示例 |
-| `07_English-Version` | 面向英文用户的核心模板 |
-| `08_Resources` | 资料索引和延伸阅读 |
-| `09_Project-Docs` | 路线图、发布检查和项目文档 |
+项目选择 VitePress，因为它能直接复用 Markdown、提供中英文导航与本地搜索，并以较低维护成本部署到 GitHub Pages。
 
-## 它最终如何使用？
+- 预期地址：<https://sunhaoyu-sawma.github.io/Yangming-Mind-OS/>
+- 本地预览：`npm install && npm run docs:dev`
+- 选型记录：[文档站选型记录](./09_Project-Docs/文档站选型记录.md)
 
-它不是 App，不是 SaaS，也不是聊天机器人本体。
+当前远端仓库不可访问，因此 Pages 地址会在仓库恢复、PR 合并且 Pages 设置为 GitHub Actions 后生效。
 
-- GitHub 页面：给别人看项目介绍、下载、Star
-- Obsidian 页面：真正使用这个系统
-- Markdown 文件：系统的内容、模板和案例
-- AI Prompt：让 ChatGPT / Claude / 本地 AI 帮你问答分析
+## Roadmap
 
-你可以自己填写模板，也可以把 Prompt 复制给 AI，让 AI 帮你把问题拆成今天能做的一小步。
+- **v1.0**：双语定位、稳定结构、来源规范、核心模板、案例、文档站与开源治理。
+- **v1.1**：模板系统与更多可复制工作流。
+- **v1.2**：社区案例库与匿名化贡献流程。
+- **v1.3**：英文内容覆盖和海外贡献者协作。
+- **v2.0**：交互式知识系统，在保持 Markdown 可移植性的前提下提供表单与关联视图。
 
-## 适合谁使用？
+完整计划见 [ROADMAP.md](./ROADMAP.md)，版本变化见 [CHANGELOG.md](./CHANGELOG.md)。
 
-这个项目适合：
+## 参与贡献
 
-- 知道很多但做不到的人
-- 容易拖延、焦虑、内耗的人
-- 想建立个人行动系统的人
-- 使用 Obsidian / Markdown 的人
-- 想把东方哲学用于现代生活和工作的人
-- 想用 AI 辅助自我反思和成长的人
+你可以贡献：出处核对、自然英文、模板可用性、匿名案例、Obsidian 工作流、断链和表达修正。
 
-## 如何使用？
+- 阅读[贡献指南](./CONTRIBUTING.md)
+- 选择一个 [Good First Issue](./GOOD_FIRST_ISSUES.md)
+- 使用 Issue 模板提交内容纠错、翻译、案例或功能建议
+- Pull Request 请保持单一主题，并说明内容属于原典、现代解释还是应用建议
 
-1. Clone 或下载这个项目。
-2. 用 Obsidian 打开整个文件夹。
-3. 从 `00_Start-Here/如何使用这个系统.md` 开始。
-4. 每天使用 `04_Daily-Practice/每日省察模板.md`。
-5. 遇到重要决策时，使用 `03_Decision-System/决策校准模板.md`。
-6. 想让 AI 帮你分析时，复制 `05_AI-Prompts/王阳明视角分析模板.md` 给 ChatGPT / Claude / 本地 AI 使用。
+项目拒绝刷星、买星、机器人账号和 Star 互换。增长来自更好的内容、更低的使用门槛、持续更新和真实分享。
 
-## 项目原则
+## 免责声明
 
-- 不做玄学化表达
-- 不做空洞鸡汤
-- 不追求复杂术语
-- 所有内容都要能落到行动
-- 所有模板都要能被普通人直接使用
+本项目是教育与自我反思工具，不是王阳明研究、Obsidian 或任何机构的官方项目，也不提供医疗、心理治疗、危机干预、法律、财务或人力资源专业意见。历史引文可能因版本而有字词和标点差异；请按[来源规范](./08_Resources/引用与来源规范.md)核对。
 
-## 当前版本
+## Star History
 
-v0.2 发布前准备阶段。当前版本已适合本地 Obsidian 使用，正在继续补充示例、英文内容和发布材料。
+如果这个系统确实帮助你完成了一次更清楚的判断或行动，欢迎 Star，让更多需要它的人发现项目。
+
+[![Star History Chart](https://api.star-history.com/svg?repos=sunhaoyu-sawma/Yangming-Mind-OS&type=Date)](https://star-history.com/#sunhaoyu-sawma/Yangming-Mind-OS&Date)
+
+## License
+
+代码、项目原创文档与模板以 [MIT License](./LICENSE) 发布。外部原典短引、第三方名称与链接仍归各自权利人所有；现代译本和图片不得因本仓库的许可而被重新授权。

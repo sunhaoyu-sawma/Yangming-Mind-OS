@@ -1,0 +1,35 @@
+name: New Case Study
+description: Propose an anonymized, practical case showing how a tool is used.
+title: "[Case] "
+labels: ["content"]
+body:
+  - type: input
+    id: situation
+    attributes:
+      label: Case situation
+      placeholder: "A team member receives contradictory feedback"
+    validations:
+      required: true
+  - type: textarea
+    id: tool
+    attributes:
+      label: Which project tool does it demonstrate?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Observable action and evidence
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy and safety
+      options:
+        - label: The case is synthetic or fully anonymized.
+          required: true
+        - label: It contains no private, confidential, medical, or identifying information.
+          required: true
+        - label: It does not present professional advice or a guaranteed outcome.
+          required: true

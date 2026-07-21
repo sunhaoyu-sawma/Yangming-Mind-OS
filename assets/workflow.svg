@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Yangming Action Loop</title>
+  <desc id="desc">Know, Align, Act, and Reflect form a feedback loop.</desc>
+  <rect width="1200" height="360" rx="16" fill="#17172b"/>
+  <path d="M180 182h230M480 182h230M780 182h230" stroke="#73789b" stroke-width="3"/>
+  <path d="m395 171 18 11-18 11M695 171l18 11-18 11M995 171l18 11-18 11" fill="none" stroke="#c4c7dd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1050 228c0 72-94 94-449 94-355 0-451-22-451-94" fill="none" stroke="#4e5274" stroke-width="2" stroke-dasharray="8 10"/>
+  <path d="m138 241 12-16 13 16" fill="none" stroke="#c4c7dd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Public Sans, Noto Sans SC, PingFang SC, system-ui, sans-serif" text-anchor="middle">
+    <g transform="translate(150 182)">
+      <circle r="62" fill="#f5f6fb"/>
+      <text y="-4" fill="#17172b" font-size="26" font-weight="700">知道</text>
+      <text y="26" fill="#4e5274" font-size="16">Know</text>
+    </g>
+    <g transform="translate(450 182)">
+      <circle r="62" fill="#676b91"/>
+      <text y="-4" fill="#fff" font-size="26" font-weight="700">校准</text>
+      <text y="26" fill="#eeeefa" font-size="16">Align</text>
+    </g>
+    <g transform="translate(750 182)">
+      <circle r="62" fill="#e04c32"/>
+      <text y="-4" fill="#fff" font-size="26" font-weight="700">行动</text>
+      <text y="26" fill="#fff2ef" font-size="16">Act</text>
+    </g>
+    <g transform="translate(1050 182)">
+      <circle r="62" fill="#343752" stroke="#8c90b0" stroke-width="2"/>
+      <text y="-4" fill="#fff" font-size="26" font-weight="700">省察</text>
+      <text y="26" fill="#d8daea" font-size="16">Reflect</text>
+    </g>
+  </g>
+</svg>

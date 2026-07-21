@@ -1,3 +1,10 @@
+---
+title: Yangming Action Loop
+type: mental-model
+lang: en
+updated: 2026-07-19
+status: maintained
+---
 # Yangming Action Loop
 
 The Yangming Action Loop turns Wang Yangming's philosophy into a practical cycle:

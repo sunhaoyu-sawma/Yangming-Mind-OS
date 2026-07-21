@@ -1,3 +1,10 @@
+---
+title: "AI Prompt: Yangming Perspective"
+type: concept
+lang: en
+updated: 2026-07-19
+status: maintained
+---
 # AI Prompt: Yangming Perspective
 
 Use the following prompt with ChatGPT, Claude, or a local AI assistant.

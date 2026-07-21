@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">Yangming Mind OS</title>
+  <desc id="desc">From knowing to doing: a practical open knowledge system inspired by Wang Yangming.</desc>
+  <image href="visual-background.jpg" x="-210" y="0" width="1600" height="640"/>
+  <rect width="1280" height="640" fill="#0d1020" opacity="0.18"/>
+  <g transform="translate(86 86)">
+    <rect width="64" height="64" rx="12" fill="#f5f6fb"/>
+    <path d="M13 17h23v14H13z" fill="#17172b"/>
+    <path d="M39 17h13v14H39z" fill="#676b91"/>
+    <path d="M13 34h23v14H13z" fill="#4d506e"/>
+    <path d="M39 34h13v14H39z" fill="#2c2f49"/>
+    <rect x="34" y="29" width="12" height="12" rx="2" fill="#e04c32"/>
+  </g>
+  <g fill="#f8f9ff" font-family="Public Sans, Noto Sans SC, PingFang SC, system-ui, sans-serif">
+    <text x="86" y="236" font-size="58" font-weight="700" letter-spacing="-1">Yangming Mind OS</text>
+    <text x="86" y="304" font-size="32" font-weight="600">阳明心学现代实践系统</text>
+    <text x="86" y="374" font-size="23" opacity="0.82">思考 · 决策 · 情绪管理 · 自我修炼</text>
+    <text x="86" y="452" font-size="19" opacity="0.64" letter-spacing="0.5">KNOW  →  ALIGN  →  ACT  →  REFLECT</text>
+  </g>
+  <rect x="86" y="498" width="54" height="6" rx="3" fill="#e04c32"/>
+</svg>

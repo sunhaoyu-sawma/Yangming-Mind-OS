@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use Yangming Mind OS in teaching, research, or a derived open project, please cite it using this metadata."
+title: "Yangming Mind OS"
+type: software
+authors:
+  - family-names: "Sun"
+    given-names: "Haoyu"
+repository-code: "https://github.com/sunhaoyu-sawma/Yangming-Mind-OS"
+url: "https://sunhaoyu-sawma.github.io/Yangming-Mind-OS/"
+version: "1.0.0"
+date-released: 2026-07-22
+license: MIT
+abstract: "An open bilingual knowledge system that turns selected ideas from Wang Yangming into practical tools for thinking, decision-making, emotional awareness, and self-cultivation."
+keywords:
+  - Wang Yangming
+  - knowledge and action
+  - decision-making
+  - reflection
+  - self-cultivation
+  - Obsidian
+  - Markdown

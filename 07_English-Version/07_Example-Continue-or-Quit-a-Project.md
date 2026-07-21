@@ -1,3 +1,10 @@
+---
+title: "Example: Should I continue this project or quit?"
+type: case
+lang: en
+updated: 2026-07-19
+status: maintained
+---
 # Example: Should I continue this project or quit?
 
 ## The Conflict

@@ -1,3 +1,10 @@
+---
+title: AI 工作流指南
+type: prompt
+lang: zh-CN
+updated: 2026-07-19
+status: maintained
+---
 # AI 工作流指南
 
 这个 vault 可以和 ChatGPT / Claude / 本地 AI 一起使用，用来辅助反思、拆解行动和校准决策。

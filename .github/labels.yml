@@ -1,0 +1,24 @@
+- name: bug
+  color: "b42318"
+  description: Broken behavior, build, workflow, or link
+- name: documentation
+  color: "4056a1"
+  description: Documentation structure, navigation, or clarity
+- name: translation
+  color: "7057ff"
+  description: Chinese/English translation or localization
+- name: content
+  color: "0e8a6a"
+  description: Concepts, templates, cases, and practice content
+- name: good first issue
+  color: "7057ff"
+  description: Focused task suitable for a first contribution
+- name: help wanted
+  color: "008672"
+  description: Maintainers welcome outside help
+- name: discussion
+  color: "d4c5f9"
+  description: Needs community input before implementation
+- name: source verification
+  color: "e99695"
+  description: Historical source, quotation, or edition needs verification

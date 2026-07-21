@@ -1,3 +1,10 @@
+---
+title: Daily Reflection Template
+type: template
+lang: en
+updated: 2026-07-19
+status: maintained
+---
 # Daily Reflection Template
 
 Date:

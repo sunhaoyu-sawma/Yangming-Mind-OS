@@ -1,3 +1,10 @@
+---
+title: "Example: I know I should study, but I keep procrastinating"
+type: case
+lang: en
+updated: 2026-07-19
+status: maintained
+---
 # Example: I know I should study, but I keep procrastinating
 
 ## The Problem

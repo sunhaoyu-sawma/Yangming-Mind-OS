@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Start here / 快速开始
+    url: https://github.com/sunhaoyu-sawma/Yangming-Mind-OS/blob/main/00_Start-Here/3%E5%88%86%E9%92%9F%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B.md
+    about: Use the project before opening a general question.
+  - name: Security and privacy
+    url: https://github.com/sunhaoyu-sawma/Yangming-Mind-OS/security
+    about: Do not disclose sensitive information in a public issue.
