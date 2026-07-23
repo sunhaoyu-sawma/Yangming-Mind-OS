@@ -129,11 +129,11 @@ AI 只用于帮助提问、拆解和寻找盲点，不替你做决定。不要�
 
 项目选择 VitePress，因为它能直接复用 Markdown、提供中英文导航与本地搜索，并以较低维护成本部署到 GitHub Pages。
 
-- 预期地址：<https://sunhaoyu-sawma.github.io/Yangming-Mind-OS/>
+- 在线地址：<https://sunhaoyu-sawma.github.io/Yangming-Mind-OS/>
 - 本地预览：`npm install && npm run docs:dev`
 - 选型记录：[文档站选型记录](./09_Project-Docs/文档站选型记录.md)
 
-当前远端仓库不可访问，因此 Pages 地址会在仓库恢复、PR 合并且 Pages 设置为 GitHub Actions 后生效。
+文档站已经通过 GitHub Actions 部署；如页面内容落后于 `main`，请先查看最新的 Pages 工作流状态。
 
 ## Roadmap
 

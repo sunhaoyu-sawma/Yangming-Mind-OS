@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440">
+  <rect width="1080" height="1440" fill="#151622"/>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; fill: #F3F0E8; }
+    .label { font-size: 22px; font-weight: 650; letter-spacing: 3px; }
+    .title { font-size: 76px; font-weight: 760; letter-spacing: -2px; }
+    .body { font-size: 34px; font-weight: 450; }
+    .small { font-size: 24px; font-weight: 500; }
+    .number { font-size: 22px; font-weight: 650; letter-spacing: 2px; }
+  </style>
+  <text class="label" x="84" y="92">YANGMING MIND OS</text>
+  <rect x="928" y="66" width="34" height="34" fill="#C94F3D"/>
+  
+  <text class="body" x="84" y="232" fill="#A8A7B0">一次使用，只走四步</text>
+  <g transform="translate(84 320)">
+    <rect width="912" height="150" fill="#252738"/>
+    <rect width="12" height="150" fill="#C94F3D"/>
+    <text x="52" y="68" font-size="45" font-weight="720">知道</text>
+    <text x="244" y="68" font-size="28" fill="#A8A7B0">写下可确认的事实</text>
+    <text x="52" y="114" font-size="23" fill="#A8A7B0">KNOW</text>
+  </g>
+  <g transform="translate(84 500)">
+    <rect width="912" height="150" fill="#252738"/>
+    <rect width="12" height="150" fill="#C94F3D"/>
+    <text x="52" y="68" font-size="45" font-weight="720">校准</text>
+    <text x="244" y="68" font-size="28" fill="#A8A7B0">看见情绪与动机的偏移</text>
+    <text x="52" y="114" font-size="23" fill="#A8A7B0">ALIGN</text>
+  </g>
+  <g transform="translate(84 680)">
+    <rect width="912" height="150" fill="#252738"/>
+    <rect width="12" height="150" fill="#C94F3D"/>
+    <text x="52" y="68" font-size="45" font-weight="720">行动</text>
+    <text x="244" y="68" font-size="28" fill="#A8A7B0">做一个能产生证据的小动作</text>
+    <text x="52" y="114" font-size="23" fill="#A8A7B0">ACT</text>
+  </g>
+  <g transform="translate(84 860)">
+    <rect width="912" height="150" fill="#252738"/>
+    <rect width="12" height="150" fill="#C94F3D"/>
+    <text x="52" y="68" font-size="45" font-weight="720">省察</text>
+    <text x="244" y="68" font-size="28" fill="#A8A7B0">回看结果，继续、调整或停止</text>
+    <text x="52" y="114" font-size="23" fill="#A8A7B0">REFLECT</text>
+  </g>
+  <line x1="84" y1="1340" x2="996" y2="1340" stroke="#393B4F" stroke-width="2"/>
+  <text class="small" x="84" y="1390" fill="#A8A7B0">开源 · Markdown-first · 中英双语</text>
+  <text class="number" x="996" y="1390" text-anchor="end">03 / 06</text>
+</svg>

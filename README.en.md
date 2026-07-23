@@ -95,10 +95,10 @@ A useful session should end with an action, evidence, and a review time—not me
 
 The project uses VitePress because it can reuse the Markdown source, provide local search and bilingual navigation, and deploy to GitHub Pages with a small maintenance footprint.
 
-- Expected URL: <https://sunhaoyu-sawma.github.io/Yangming-Mind-OS/>
+- Live site: <https://sunhaoyu-sawma.github.io/Yangming-Mind-OS/>
 - Local preview: `npm install && npm run docs:dev`
 
-The current remote repository is not accessible, so the public URL will become live only after the repository is restored, this work is merged, and Pages is configured to use GitHub Actions.
+The documentation site is deployed through GitHub Actions. If it appears behind `main`, check the latest Pages workflow run first.
 
 ## Roadmap
 

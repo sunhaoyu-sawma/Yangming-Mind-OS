@@ -30,7 +30,7 @@ Typography, logo, and all diagrams were then composed deterministically as SVG s
 
 ## GitHub setup
 
-Upload `social-preview.png` in **Repository Settings → General → Social preview** after the remote repository is accessible. GitHub does not read a Social Preview image automatically from the repository tree.
+`social-preview.png` is currently uploaded in **Repository Settings → General → Social preview**. When the image changes, update both the repository asset and the uploaded Social Preview because GitHub does not read it automatically from the repository tree.
 
 ## Safety
 

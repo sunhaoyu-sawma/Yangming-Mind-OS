@@ -2,13 +2,13 @@
 title: English launch drafts
 type: promotion
 lang: en
-updated: 2026-07-19
+updated: 2026-07-22
 status: draft
 ---
 
 # English launch drafts
 
-Replace `[GitHub URL]`, `[Docs URL]`, and screenshot placeholders only after they are live. These drafts make no adoption or ranking claims.
+The GitHub and documentation URLs were verified on 2026-07-22. Confirm the target community rules and final screenshots before publishing. These drafts make no adoption or ranking claims.
 
 ## Hacker News
 
@@ -26,7 +26,7 @@ The repository explicitly separates historical text, modern interpretation, and 
 
 I would value feedback on two things: can a newcomer complete the first exercise in three minutes, and are the source/translation boundaries clear enough?
 
-[GitHub URL]
+<https://github.com/sunhaoyu-sawma/Yangming-Mind-OS>
 
 ## Reddit
 
@@ -48,7 +48,7 @@ I have tried to make the historical boundary explicit: direct quotations need lo
 
 Everything is plain Markdown and can be opened as an Obsidian vault. I would appreciate practical feedback after trying the 3-minute start—not star trades or promotion exchanges.
 
-[GitHub URL]
+<https://github.com/sunhaoyu-sawma/Yangming-Mind-OS>
 
 ## Product Hunt
 

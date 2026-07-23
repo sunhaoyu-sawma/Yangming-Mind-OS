@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440">
+  <rect width="1080" height="1440" fill="#F3F0E8"/>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; fill: #1C1D28; }
+    .label { font-size: 22px; font-weight: 650; letter-spacing: 3px; }
+    .title { font-size: 76px; font-weight: 760; letter-spacing: -2px; }
+    .body { font-size: 34px; font-weight: 450; }
+    .small { font-size: 24px; font-weight: 500; }
+    .number { font-size: 22px; font-weight: 650; letter-spacing: 2px; }
+  </style>
+  <text class="label" x="84" y="92">YANGMING MIND OS</text>
+  <rect x="928" y="66" width="34" height="34" fill="#C94F3D"/>
+  
+  <text class="body" x="84" y="250" fill="#666572">很多人缺的不是更多道理</text>
+  <text class="title" x="84" y="390">而是把理解</text>
+  <text class="title" x="84" y="498">变成行为的过程</text>
+  <g transform="translate(84 700)">
+    <rect width="278" height="300" fill="none" stroke="#DED9CF" stroke-width="3"/>
+    <text x="34" y="72" font-size="26" font-weight="650" fill="#C94F3D">01</text>
+    <text x="34" y="152" font-size="48" font-weight="720">拖延</text>
+    <text x="34" y="212" font-size="25" fill="#666572">知道该做</text>
+    <text x="34" y="252" font-size="25" fill="#666572">却迟迟没开始</text>
+  </g>
+  <g transform="translate(401 700)">
+    <rect width="278" height="300" fill="none" stroke="#DED9CF" stroke-width="3"/>
+    <text x="34" y="72" font-size="26" font-weight="650" fill="#C94F3D">02</text>
+    <text x="34" y="152" font-size="48" font-weight="720">情绪</text>
+    <text x="34" y="212" font-size="25" fill="#666572">感受很真实</text>
+    <text x="34" y="252" font-size="25" fill="#666572">但不自动等于事实</text>
+  </g>
+  <g transform="translate(718 700)">
+    <rect width="278" height="300" fill="none" stroke="#DED9CF" stroke-width="3"/>
+    <text x="34" y="72" font-size="26" font-weight="650" fill="#C94F3D">03</text>
+    <text x="34" y="152" font-size="48" font-weight="720">选择</text>
+    <text x="34" y="212" font-size="25" fill="#666572">想得很多</text>
+    <text x="34" y="252" font-size="25" fill="#666572">却没有新证据</text>
+  </g>
+  <line x1="84" y1="1340" x2="996" y2="1340" stroke="#DED9CF" stroke-width="2"/>
+  <text class="small" x="84" y="1390" fill="#666572">开源 · Markdown-first · 中英双语</text>
+  <text class="number" x="996" y="1390" text-anchor="end">02 / 06</text>
+</svg>
