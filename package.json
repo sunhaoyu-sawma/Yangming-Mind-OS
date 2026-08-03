@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "cspell": "10.0.1",
-    "markdownlint-cli2": "0.23.1",
+    "markdownlint-cli2": "0.23.2",
     "vitepress": "1.6.4"
   },
   "overrides": {
